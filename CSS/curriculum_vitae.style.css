@@ -1,0 +1,539 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+
+}
+
+body {
+    background-color: floralwhite;
+
+}
+
+@media screen and (min-width: 992px){
+    header {
+        background-color: darkseagreen;
+        display: flex;
+        align-items: center;
+        color: white;
+    }
+
+    .Triangle {
+        width: 0;
+        height: 0;
+        border-right: 95vw solid transparent;
+        border-top: 20px solid darkseagreen;
+    }
+
+    .profile {
+        width: 500px;
+        color: white;
+        font-size: 18px;
+        padding: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+
+    .profile img {
+        border-radius: 50%;
+        border: 1px solid black;
+        width: 200px;
+    }
+
+    .profile img:hover {
+        cursor: pointer;
+        box-shadow: 2px 2px 4px white;
+    }
+
+    .profile-details p {
+        font-size: 15px;
+    }
+
+    #inleiding {
+        width: 500px;
+    }
+
+    main{
+        display: flex;
+        margin: 10px 0;
+    }
+
+    #left {
+        width: 40vw;
+        border-right: 3px solid green;
+    }
+
+    #school {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 3px solid green;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+    #school a{
+        text-decoration: none;
+        color: black;
+    }
+
+    #school a:hover {
+        text-decoration: underline;
+    }
+
+    #school a:visited {
+        text-decoration: none;
+        color: black;
+    }
+
+    #school p{
+        text-align: right;
+    }
+
+    .diploma{
+        margin: 10px;
+    }
+
+    #ervaring {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 3px solid green;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+
+    #ervaring p{
+        text-align: right;
+    }
+
+    #ervaring a{
+        text-decoration: none;
+    }
+
+    .werk{
+        margin: 20px;
+    }
+
+    #Hobby {
+        display: flex;
+        flex-direction: column;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+
+    #right{
+        width: 60vw;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    table, th, td{
+        border: 1px solid darkseagreen;
+        padding: 10px;
+        text-align: center;
+    }
+
+    table thead{
+        font-weight: bold;
+    }
+
+    table thead th{
+        font-size: 20px;
+    }
+
+    table tr:nth-child(even){
+        background-color: #8adc8a;
+        color: black;
+    }
+
+    table tr:nth-child(odd){
+        background-color: darkseagreen;
+        color: black;
+    }
+
+    table{
+        margin: 10px;
+    }
+
+    #Talenkennis_mobile{
+        display: none;
+    }
+
+    #Vaardigheden{
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .vaardigheden{
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .vaardigheden *{
+        padding: 10px;
+    }
+
+    .vaardigheden ul{
+        list-style: none;
+
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        color: white;
+        background-color: green;
+        padding: 10px 0;
+    }
+
+    footer a{
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    footer a:hover{
+        color: black;
+    }
+}
+
+::selection{
+    background: limegreen;
+}
+
+@media screen and (max-width: 992px) and (min-width: 576px){
+.wrapper{
+    display: flex;
+}
+
+   header{
+       display: flex;
+       flex-direction: column;
+       align-items: flex-start;
+       width: 30vw;
+       min-width: 250px;
+       background-color: darkseagreen;
+   }
+
+   header img{
+       border-radius: 50%;
+       margin: 5px;
+       width: 150px;
+   }
+
+   header img:hover{
+       cursor: pointer;
+       box-shadow: 2px 2px 4px white;
+   }
+
+   .profile{
+       margin: 20px;
+   }
+
+   #inleiding {
+       margin: 20px;
+   }
+    #school {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 3px solid green;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+    #school a{
+        text-decoration: none;
+        color: black;
+    }
+
+    #school a:hover {
+        text-decoration: underline;
+    }
+
+    #school a:visited {
+        text-decoration: none;
+        color: black;
+    }
+
+    #school p{
+        text-align: right;
+    }
+
+    .diploma{
+        margin: 10px;
+    }
+
+    #ervaring {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 3px solid green;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+
+    #ervaring p{
+        text-align: right;
+    }
+
+    #ervaring a{
+        text-decoration: none;
+    }
+
+    .werk{
+        margin: 20px;
+    }
+
+    #Hobby {
+        display: flex;
+        flex-direction: column;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+
+    table{
+        display:None;
+    }
+
+    #Talenkennis_mobile{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+    }
+
+    #TalenOverzicht{
+        background-color: darkseagreen;
+        border-radius: 10px;
+        display: flex;
+    }
+
+    #Talenkennis_mobile ul{
+        list-style: none;
+        padding: 20px 0;
+        padding-left: 30px;
+    }
+
+    #Talenkennis_mobile li{
+        padding: 5px;
+    }
+
+    span{
+        background-color: green;
+        margin: 2px;
+        color: green;
+        border: 2px solid black;
+    }
+
+    #Vaardigheden{
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .vaardigheden{
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .vaardigheden *{
+        padding: 10px;
+    }
+
+    .vaardigheden ul{
+        list-style: none;
+
+    }
+
+    footer {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        color: white;
+        background-color: green;
+        padding: 10px 0;
+    }
+
+    footer a{
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    footer a:hover{
+        color: black;
+    }
+}
+
+@media screen and (max-width: 576px){
+    *{
+        font-size: 14px;
+    }
+
+    header {
+        background-color: darkseagreen;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        color: white;
+    }
+    header img{
+        height: 250px;
+        border-radius: 50%;
+    }
+
+    header img:hover{
+        cursor: pointer;
+        box-shadow: 2px 2px 4px white;
+    }
+
+    .profile{
+        margin: 20px;
+    }
+
+    #inleiding {
+        margin: 20px;
+    }
+
+    #school {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 3px solid green;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+    #school a{
+        text-decoration: none;
+        color: black;
+    }
+
+    #school a:hover {
+        text-decoration: underline;
+    }
+
+    #school a:visited {
+        text-decoration: none;
+        color: black;
+    }
+
+    #school p{
+        text-align: right;
+    }
+
+    .diploma{
+        margin: 10px;
+    }
+
+    #ervaring {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 3px solid green;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+
+    #ervaring p{
+        text-align: right;
+    }
+
+    #ervaring a{
+        text-decoration: none;
+    }
+
+    .werk{
+        margin: 20px;
+    }
+
+    #Hobby {
+        display: flex;
+        flex-direction: column;
+        margin: 10px 10px;
+        padding-left: 30px;
+    }
+
+    table{
+        display:None;
+    }
+
+    #Talenkennis_mobile{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-top: 20px;
+    }
+
+    #TalenOverzicht{
+        background-color: darkseagreen;
+        border-radius: 10px;
+        display: flex;
+    }
+
+    #Talenkennis_mobile ul{
+        list-style: none;
+        padding: 20px 0;
+        padding-left: 40px;
+    }
+
+    #Talenkennis_mobile li{
+        padding: 5px;
+    }
+
+    span{
+        background-color: green;
+        margin: 2px;
+        color: green;
+        border: 2px solid black;
+    }
+
+    #Vaardigheden{
+        margin-top: 20px;
+        text-align: center;
+    }
+
+    .vaardigheden{
+        width: 100%;
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    .vaardigheden *{
+        padding: 10px;
+    }
+
+    .vaardigheden ul{
+        list-style: none;
+
+    }
+
+    footer {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-evenly;
+        align-items: center;
+        color: white;
+        background-color: green;
+        padding: 10px 0;
+    }
+
+    footer * {
+        margin: 5px;
+    }
+
+    footer a{
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    footer a:hover{
+        color: black;
+    }
+}
